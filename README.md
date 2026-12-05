@@ -12,11 +12,7 @@ I build, connect, and refine AI tools to make them more useful in practice.
 </div>
 
 
-<!-- atmos-portfolio-navigation -->
-
-> **Public project:** [Codex Skills](https://github.com/xbatxmanx/codex-skills#catalog) · Arabic and English guides, original instructions, and documented requirements.
->
-> **بالعربي:** أشتغل على تطبيقات الذكاء الاصطناعي المحلية، وربط النماذج والأدوات، وتجربة سير العمل. [فهرس المهارات](https://github.com/xbatxmanx/codex-skills#catalog) متاح بالعربية والإنجليزية.
+**بالعربي:** أشتغل على تطبيقات الذكاء الاصطناعي المحلية، وربط النماذج والأدوات، وتجربة سير العمل.
 
 ---
 
