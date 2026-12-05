@@ -14,7 +14,9 @@ I build, connect, and refine AI tools to make them more useful in practice.
 
 <!-- atmos-portfolio-navigation -->
 
-> **Explore the portfolio:** [Local Runtime](https://github.com/xbatxmanx/atmos-local-runtime) · [Workbench](https://github.com/xbatxmanx/atmos-workbench) · [Pixel Office](https://github.com/xbatxmanx/atmos-pixel-office) · [Router](https://github.com/xbatxmanx/Atmos-Router) · [Connect](https://github.com/xbatxmanx/atmos-connect) · [Video Studio](https://github.com/xbatxmanx/atmos-video-studio) · [Private Shield](https://github.com/xbatxmanx/atmos-private-shield) · [FileGuard](https://github.com/xbatxmanx/fileguard)
+> **Public project:** [Codex Skills](https://github.com/xbatxmanx/codex-skills#catalog) · Arabic and English guides, original instructions, and documented requirements.
+>
+> **بالعربي:** أشتغل على تطبيقات الذكاء الاصطناعي المحلية، وربط النماذج والأدوات، وتجربة سير العمل. [فهرس المهارات](https://github.com/xbatxmanx/codex-skills#catalog) متاح بالعربية والإنجليزية.
 
 ---
 
@@ -38,7 +40,7 @@ I'm interested in the full path from an idea to a working tool: how it behaves, 
 
 ### [Codex Skills ↗](https://github.com/xbatxmanx/codex-skills)
 
-A curated skill library for AI workflows, with Arabic and English documentation covering security, data analysis, investment research, and idea evaluation.
+A curated archive of skills for AI workflows, with Arabic and English documentation. The catalog lists what is included and which skills reference unbundled resources.
 
 [Explore the catalog](https://github.com/xbatxmanx/codex-skills#catalog) &nbsp; · &nbsp; [Usage guide](https://github.com/xbatxmanx/codex-skills/blob/main/docs/USAGE.md) &nbsp; · &nbsp; [Requirements & limitations](https://github.com/xbatxmanx/codex-skills/blob/main/docs/DEPENDENCIES.md)
 
